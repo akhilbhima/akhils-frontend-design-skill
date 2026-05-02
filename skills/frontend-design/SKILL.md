@@ -12,7 +12,7 @@ The user provides frontend requirements: a component, page, application, or inte
 
 Before coding, understand the context and commit to a BOLD aesthetic direction:
 - **Purpose**: What problem does this interface solve? Who uses it?
-- **Tone**: Pick an extreme: brutally minimal, maximalist chaos, retro-futuristic, organic/natural, luxury/refined, playful/toy-like, editorial/magazine, brutalist/raw, art deco/geometric, soft/pastel, industrial/utilitarian, etc. There are so many flavors to choose from. Use these for inspiration but design one that is true to the aesthetic direction.
+- **Tone**: Pick an extreme: brutally minimal, maximalist chaos, retro-futuristic, organic/natural, luxury/refined, playful/toy-like, editorial/magazine, monochrome editorial field manual, brutalist/raw, art deco/geometric, soft/pastel, industrial/utilitarian, etc. There are so many flavors to choose from. Use these for inspiration but design one that is true to the aesthetic direction.
 - **Constraints**: Technical requirements (framework, performance, accessibility).
 - **Differentiation**: What makes this UNFORGETTABLE? What's the one thing someone will remember?
 
@@ -40,3 +40,13 @@ Interpret creatively and make unexpected choices that feel genuinely designed fo
 **IMPORTANT**: Match implementation complexity to the aesthetic vision. Maximalist designs need elaborate code with extensive animations and effects. Minimalist or refined designs need restraint, precision, and careful attention to spacing, typography, and subtle details. Elegance comes from executing the vision well.
 
 Remember: Claude is capable of extraordinary creative work. Don't hold back, show what can truly be created when thinking outside the box and committing fully to a distinctive vision.
+
+## Reference Aesthetics
+
+Optional preset aesthetics distilled from real production builds — load only when the brief calls for that specific direction. Each file contains palette tokens, font stacks, component recipes, motion code, copy vocabulary, and a step-by-step implementation checklist.
+
+- [`aesthetics/monochrome-editorial.md`](aesthetics/monochrome-editorial.md) — **Monochrome Editorial Field Manual.** Strict black/white/grey, condensed display fonts (Special Gothic Condensed One) paired with Inter, corner-bracket card trim, dashed editorial rules, sticky glass nav with flush edges, IntersectionObserver scroll reveal, hero typewriter, hover-to-expand FAQ with tap-accordion fallback, hover-grow flex amenity cards, marquee with mask-image edge fades. Use when the brief is editorial, technical, archival, "field manual", developer tool, research lab, or any context where refined paper-like seriousness beats playful color. Includes a complete iOS autoplay video fallback.
+
+When applying a reference aesthetic: read the preset file end-to-end first, then implement the recipes verbatim where they fit and adapt where the brief diverges. The presets are starting points, not cages — keep the signature elements (corner brackets, dashed rules, eyebrow chips for monochrome-editorial) and let everything else flex to the brief.
+
+If the brief doesn't match any preset, design from the principles in the sections above. Never force a preset onto a brief that fights it (e.g. don't use monochrome-editorial for a kids' game site).

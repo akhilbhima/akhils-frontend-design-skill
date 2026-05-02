@@ -38,6 +38,21 @@ Just describe what you want:
 
 Claude will pick a clear aesthetic direction and execute it with precision instead of producing the same purple-gradient-on-white SaaS template.
 
+## Reference Aesthetics
+
+This fork adds opt-in aesthetic presets distilled from real builds. Each preset is a single Markdown file Claude can load on demand — they're not auto-included on every invocation, so the base skill stays lean.
+
+- [`skills/frontend-design/aesthetics/monochrome-editorial.md`](skills/frontend-design/aesthetics/monochrome-editorial.md) — **Monochrome Editorial Field Manual.** The exact aesthetic used on the ETH NS site: strict black/white/grey, Special Gothic Condensed One display, corner-bracket card trim, dashed editorial rules, sticky glass nav with flush edges, IntersectionObserver scroll reveal, hero typewriter, hover-to-expand FAQ with tap-accordion fallback on touch, hover-grow flex amenity cards, marquee with mask-image edge fades. Includes a complete iOS Safari autoplay video fallback recipe. Use when the brief is editorial, technical, archival, or research-toned.
+
+To invoke a preset, just say so:
+
+```
+"Build the landing page in the monochrome editorial style"
+"Apply the field-manual aesthetic from the skill's reference presets"
+```
+
+Claude will read the preset file before designing.
+
 ## Credits
 
-Original skill authored by Anthropic (Prithvi Rajasekaran, Alexander Bricken). Repackaged here for personal use. See [LICENSE](LICENSE) for terms.
+Original skill authored by Anthropic (Prithvi Rajasekaran, Alexander Bricken). Repackaged with additional reference aesthetics by Akhil. See [LICENSE](LICENSE) for terms.
